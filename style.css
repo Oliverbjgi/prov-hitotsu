@@ -1,0 +1,48 @@
+body{
+    background-color: #add8e6;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header img{
+    max-height: 150px;
+    max-width: 150px;
+}
+#divhed{
+    padding: 15px;
+    font-size: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding-left: 390px;
+    padding-right: 390px;
+}
+main{
+    display: flex;
+justify-content: center;
+
+}
+main div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+main img{
+    display: flex;
+    align-items: center;
+    max-width: 250px;
+    max-height:min-content;
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+#aikbild{
+max-height: 270px;
+max-width: 270px;
+}
